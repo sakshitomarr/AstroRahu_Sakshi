@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Lato:wght@300;400;700&family=Poppins:wght@300;400;600&display=swap');
+
+:root {
+  --bg-cosmic: radial-gradient(circle at 50% 50%, #0a0f1d 0%, #03050a 100%);
+  --gold-primary: #ffec8b;
+  --gold-glow: rgba(255, 236, 139, 0.45);
+  --gold-dark: #bfa34c;
+  --glass-surface: rgba(13, 17, 23, 0.7);
+  --glass-border: rgba(255, 236, 139, 0.12);
+  --text-bright: #f0f2f5;
+  --text-muted: #8b949e;
+}
+
+body {
+  background: var(--bg-cosmic);
+  color: var(--text-bright);
+  font-family: 'Lato', sans-serif;
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h1, h3 {
+  font-family: 'Cinzel', serif;
+  letter-spacing: 1px;
+  color: var(--gold-primary);
+}
+
+.calculator-card {
+  background: var(--glass-surface);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid var(--glass-border);
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 550px;
+  width: 100%;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.cosmic-input {
+  padding: 12px 20px;
+  border: 1px solid var(--glass-border);
+  background: #04060c;
+  color: var(--gold-primary);
+  font-size: 1rem;
+  outline: none;
+  font-family: 'Poppins', sans-serif;
+  border-radius: 4px;
+}
+
+.cosmic-btn {
+  padding: 12px 28px;
+  font-size: 0.95rem;
+  color: #03050a;
+  border-radius: 4px;
+  background: linear-gradient(135deg, var(--gold-primary) 0%, var(--gold-dark) 100%);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-left: 10px;
+}
+
+.cosmic-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 15px var(--gold-glow);
+}
